@@ -1,1 +1,2 @@
-Welcome to the grant-sift wiki!
+- [Grant Sift in Claude: setup](https://github.com/ncsa/grant-sift/wiki/Grant-Sift-in-Claude:-setup)
+- [Grant Sift: how authentication works](https://github.com/ncsa/grant-sift/wiki/Grant-Sift:-how-authentication-works)
