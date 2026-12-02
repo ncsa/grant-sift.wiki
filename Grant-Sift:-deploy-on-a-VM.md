@@ -53,9 +53,6 @@ any that clash in `.env` (`GRANT_SIFT_HTTP_PORT`, `KEYCLOAK_HTTP_PORT`,
 git clone https://github.com/ncsa/grant-sift.git ~/grant-sift && cd ~/grant-sift/docker/compose
 ```
 
-Until [ncsa/grant-sift#88](https://github.com/ncsa/grant-sift/pull/88) is merged, the stack lives on its branch: run
-`git checkout 87-docker-compose-stack` in `~/grant-sift` first.
-
 ## 2. `.env`
 
 ```bash
@@ -284,7 +281,3 @@ Back up the named volumes; nothing does it for you:
 - `grant-sift_grafana_data`: Grafana users and settings
 
 `caddy_data` holds certificates, which are reissued if lost.
-
----
-
-Source: [`docker/compose/DEPLOY.md`](https://github.com/ncsa/grant-sift/blob/main/docker/compose/DEPLOY.md) in the repo. Change it there, then update this page.
